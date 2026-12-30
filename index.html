@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#181917">
-<title>Pywel Codex: Crimson Desert 100% tracker, interactive map and guide</title>
+<title>Pywel Codex: the complete Crimson Desert companion, map and 100% guide</title>
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <script>
 /* a file that did not arrive leaves the page blank: load it all again, a few times at most */
@@ -16,7 +16,7 @@
 })();
 </script>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="app.css?v=202612300335">
+<link rel="stylesheet" href="app.css?v=202612300347">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -30,14 +30,14 @@
 <link rel="canonical" href="https://pywel-codex.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pywel Codex">
-<meta property="og:title" content="Pywel Codex: Crimson Desert 100% tracker, interactive map and guide">
+<meta property="og:title" content="Pywel Codex: the complete Crimson Desert companion, map and 100% guide">
 <meta property="og:description" content="Free Crimson Desert 100% companion by Nicknrss: an interactive map with every chest, wanted poster, Abyss ruin and collectible, quest walkthroughs, all 41 achievements and progress tracking. Works in the browser on phones, for PC, PS5 and Xbox players.">
 <meta property="og:url" content="https://pywel-codex.github.io/">
 <meta property="og:image" content="https://pywel-codex.github.io/og.png">
 <meta property="og:image:width" content="1440">
 <meta property="og:image:height" content="900">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pywel Codex: Crimson Desert 100% tracker, interactive map and guide">
+<meta name="twitter:title" content="Pywel Codex: the complete Crimson Desert companion, map and 100% guide">
 <meta name="twitter:description" content="Free Crimson Desert 100% companion by Nicknrss: an interactive map with every chest, wanted poster, Abyss ruin and collectible, quest walkthroughs, all 41 achievements and progress tracking. Works in the browser on phones, for PC, PS5 and Xbox players.">
 <meta name="twitter:image" content="https://pywel-codex.github.io/og.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pywel Codex", "url": "https://pywel-codex.github.io/", "description": "Free Crimson Desert 100% companion by Nicknrss: an interactive map with every chest, wanted poster, Abyss ruin and collectible, quest walkthroughs, all 41 achievements and progress tracking. Works in the browser on phones, for PC, PS5 and Xbox players.", "applicationCategory": "GameApplication", "operatingSystem": "Windows, macOS, Linux, iOS, Android, Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["pt-BR", "en", "es", "es-MX", "fr", "de", "it", "pl", "ru", "tr", "ja", "ko", "zh-CN", "zh-TW", "ar"], "author": {"@type": "Person", "name": "Nicknrss", "url": "https://github.com/Nicknrss"}, "image": "https://pywel-codex.github.io/og.png", "sameAs": ["https://github.com/Nicknrss/pywel-codex"]}</script>
@@ -61,24 +61,36 @@
 </header>
 <div class="update-bar hidden" id="updateBar"></div>
 <div class="job hidden" id="job"><div class="spinner"></div><span id="jobText"></span><div class="bar"><i id="jobBar"></i></div></div>
-<main id="main" tabindex="-1"><div class="loading"><img src="icon.svg" width="72" height="72" alt=""><p>Pywel Codex</p></div></main>
+<main id="main" tabindex="-1"><div class="loading"><img src="icon.svg" width="72" height="72" alt=""><p>Pywel Codex</p></div><section class="seo-intro">
+  <h1>Pywel Codex: the complete Crimson Desert companion</h1>
+  <p>Free Crimson Desert 100% companion by Nicknrss: an interactive map with every chest, wanted poster, Abyss ruin and collectible, quest walkthroughs, all 41 achievements and progress tracking. Works in the browser on phones, for PC, PS5 and Xbox players.</p>
+  <ul>
+    <li><b>Interactive map</b> of Pywel drawn like the in-game map: chests, wanted criminals, Abyss ruins, sealed artifacts, constellations, labyrinths, the Abyss and the Great Ocean islands.</li>
+    <li><b>100% guide</b>: story, factions, challenges, exploration and the journal, with what is left and where it is.</li>
+    <li><b>All 41 achievements / trophies</b> with what to do and missable warnings.</li>
+    <li><b>Wanted posters and board quests</b> of each region, with what you have not picked up yet.</li>
+    <li>For <b>PC</b> (reads your save on its own), <b>PS5 and Xbox</b> (manual tracking) and <b>phones</b> (iPhone and Android).</li>
+  </ul>
+  <p lang="pt-BR">Guia 100% de Crimson Desert com mapa interativo, baús, procurados, conquistas e missões. Funciona no celular, no PC, no PS5 e no Xbox.</p>
+  <p><a href="https://github.com/Nicknrss/pywel-codex/releases/latest">Download for Windows and Linux</a> · <a href="https://github.com/Nicknrss/pywel-codex">Source code on GitHub</a> · made by <a href="https://github.com/Nicknrss" rel="author"><b>Nicknrss</b></a></p>
+</section></main>
 <div class="modal-backdrop hidden" id="modal"><div class="modal" role="dialog" aria-modal="true"><button class="icon-btn close" id="modalClose" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="modalBody"></div></div></div>
 <div class="toasts" id="toasts"></div>
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="vendor/qrcode/qrcode.js"></script>
-<script src="i18n.js?v=202612300335"></script>
-<script>window.PYWEL_SITE = {"version": "3.6.3", "build": "202612300335", "locales": ["pt-BR", "en", "es", "es-MX", "fr", "de", "it", "pl", "ru", "tr", "ja", "ko", "zh-CN", "zh-TW", "ar"], "art": {"hero": true, "logo": true, "capsule": true}};</script>
-<script src="core.js?v=202612300335"></script>
-<script src="savefile.js?v=202612300335"></script>
-<script src="static.js?v=202612300335"></script>
-<script src="mapview.js?v=202612300335"></script>
-<script src="pages.js?v=202612300335"></script>
-<script src="items.js?v=202612300335"></script>
-<script src="manual.js?v=202612300335"></script>
-<script src="report.js?v=202612300335"></script>
-<script src="community.js?v=202612300335"></script>
-<script src="remote.js?v=202612300335"></script>
-<script src="gamewatch.js?v=202612300335"></script>
-<script src="app.js?v=202612300335"></script>
+<script src="i18n.js?v=202612300347"></script>
+<script>window.PYWEL_SITE = {"version": "3.6.3", "build": "202612300347", "locales": ["pt-BR", "en", "es", "es-MX", "fr", "de", "it", "pl", "ru", "tr", "ja", "ko", "zh-CN", "zh-TW", "ar"], "art": {"hero": true, "logo": true, "capsule": true}};</script>
+<script src="core.js?v=202612300347"></script>
+<script src="savefile.js?v=202612300347"></script>
+<script src="static.js?v=202612300347"></script>
+<script src="mapview.js?v=202612300347"></script>
+<script src="pages.js?v=202612300347"></script>
+<script src="items.js?v=202612300347"></script>
+<script src="manual.js?v=202612300347"></script>
+<script src="report.js?v=202612300347"></script>
+<script src="community.js?v=202612300347"></script>
+<script src="remote.js?v=202612300347"></script>
+<script src="gamewatch.js?v=202612300347"></script>
+<script src="app.js?v=202612300347"></script>
 </body>
 </html>
